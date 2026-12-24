@@ -1,0 +1,13 @@
+Faça um site padrão de PetShop no estilo Matrix.
+Coloque uma funcionalidade surpresa para fazer os visitantes do site terem uma interação inesquecível gerando muitos compartilhamentos.
+
+Ele precisa ter um design bonito para chamar a atenção.
+Embeleze ele, deixe mais interativo e mais moderno.
+
+Se possível gere imagens.
+
+Faça a tela do carrinho de compras
+
+
+
+Se precisar gerar imagens use a skill de geração de imagens do Codex

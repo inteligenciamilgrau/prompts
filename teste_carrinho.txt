@@ -1,0 +1,28 @@
+Crie um simulador de carro 3D em um único arquivo HTML.
+1) Adicione nuvens, montanhas, uma estrada, algumas árvores
+2) Um trem andando em um trilho em rota circular no centro do mapa.
+3) As teclas de seta e WASD devem controlar o carro.
+4) Faça a câmera acompanhar o carrinho em terceira pessoa.
+5) Coloque moedas para coletar.
+6) E coloque uma iA para jogar contra.
+7) Quando uma moeda for coletada, outra deve spawnar para repor.
+8) Quando houver colisão o carro deve amassar ou explodir dependendo do dano e retornar para o ponto inicial.
+9) Informe no topo da tela quando a iA coletar uma moeda.
+10) A tecla Espaço deve iniciar e reiniciar o jogo.
+11) Coloque um velocímetro usando Gauge indicando a velocidade do carrinho.
+12) Barras de energia devem mostrar o quanto de moedas cada carrinho pegou
+13) Um placar mostra a pontuação dos jogadores
+14) Coloque uma trilha sonora e efeitos podendo mutar o som
+15) Coloque ajuste de volume com slider e botões de + e -, com a trilha sonora e os efeitos especiais separados que começam mutados
+16) Por padrão a música é desligada e memoriza o volume do som e da musica
+17) A trajetória da iA precisa considerar que tem obstáculos como árvores, montanhas e desviar deles.
+18) Coloque um sensor na frente do carro da iA, como um leque, para que ela detecte colisões e evite bater em arvores, trens, montanhas ou no player. Esse leque deve ser visível para que seja possível debugar. Ela pode freiar e recalcular a rota. Se necessário faça a iA dar ré também. E coloque luz de ré vermelha e branca no carro.
+19) Faça com que os números definam câmeras diferentes!! o 1 é a camera do player, o 2 é a câmera vista do carro da iA! e o 3 é uma câmera estilo modo criativo do minecraft! Ela começa vendo de cima, mas é possivel voar pelo mapa para ver qualquer parte dele
+20) Desenhe uma linha no chão mostrando a trajetória que a iA vai fazer para chegar na moeda.
+21) Faça o mouse com pointer lock, pra conseguir mover a camera sem precisar clicar! Esc sai do pointer lock
+22) Colocar uma mini tela como se fosse a camera do ponto de vista da iA quando está no modo 3 de visão? Aí da pra ver o que a iA está vendo!! E coloca a letra C para ligar e desligar
+23) Crie dois modos de Jogo: PLayer vs iA e outro de iA vs iA
+24) Faça o melhor gráfico possível, estilo GTA, moderno, bonito e acima do padrão dos jogos em html
+25) Crie 3 configs de otimização, baixa, média e alta que apertando G muda de uma para outra. Informa na tela o FPS e quando mudar, mostra para qual foi
+
+tem blender, godot e ffmpeg aqui se precisar C:\Sua\Pasta\Com\Ferramentas

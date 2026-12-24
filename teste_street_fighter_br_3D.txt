@@ -1,0 +1,30 @@
+1) Faça uma versão do Street FIghter BR 3D!
+2) Crie um personagem para cada uma das 5 regiões do Brasil!
+3) Os personagens devem ter características da região! As pessoas que vão jogar precisam se identificar
+4) Faça pelo menos um tipo de soco, chute, abaixar, pular, defesa e golpe especial
+5) Faça o background de cada cenário. 
+6) Faça um chefão final com um cenário especial
+7) Faça a animação do Idle, chute, chute abaixado (rasteira), chute pulando, soco, soco abaixado, soco pulando, defesa, abaixar, pular, de comemoração da vitória, caído no chão quando perde e especial de cada um dos 5 personagens e também do chefão final. 
+8) Faça a tela de abertura. Use o melhor gerador de imagem para gerar a tela de abertura.
+9) Um mapa do Brasil para a seleção dos jogadores. Use o melhor gerador de imagem para gerar a tela de seleção do mapa.
+10) Coloque uma música para cada ambiente
+11) Uma tela de config para ajustar o volume da música e dos efeitos especiais
+12) Permita controlar os menus com as teclas WASD e espaço para selecionar! Assim se o jogador quiser pode usar o mouse ou não
+13) Quando o jogador for atacado e ele estiver apertando para trás, ele deve defender
+14) Permita controlar os menus com as teclas WASD e espaço para selecionar! Assim se o jogador quiser não precisa do mouse
+15) Faça um turno com melhor de 3!! quem ganha duas vence!! 
+16) Faz uma abertura escrevendo Round 1, 2 ou 3 e FIght !!
+17) Quando alguém ganhar o round, faça o ultimo golpe em camera lenta
+18) Quando termina o melhor de 3, coloca o rosto do perdedor com um X e do ganhador com um troféu
+19) Coloca uma iA como adversário por padrão e player 2 opcional!
+20) Se tiver player 2, eles devem poder selecionar jogadores ao mesmo tempo na tela de seleção
+21) Quando o round termina tem que passar de fase!! tem que derrotar todos os outros jogadores e depois ir pro chefão final
+22) Para a geração dos jogadores, considere que eles sempre estão com o adversário do lado direito deles. E sincronize a posição em um ponto fixo para que o jogador pareça se movimentar de forma coerente e mantenha o tamanho correto em gerações diferentes.
+23) Para cada personagem faça um final personalizado quando a pessoa finaliza o chefão final.
+24) O jogo precisa ser 3D com assets para cada jogador. Gere imagens se necessário e use o Blender para criar o player.
+
+tem blender, godot e ffmpeg aqui se precisar C:\Sua\Pasta\Com\Ferramentas
+
+
+
+Se precisar gerar imagens use a skill de geração de imagens do Codex

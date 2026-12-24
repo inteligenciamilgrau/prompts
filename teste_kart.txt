@@ -1,0 +1,35 @@
+Crie um jogo estilo Mario Kart 3D em um único arquivo HTML.
+
+1) Adicione um circuito de corrida com curvas, retas, montanhas ao fundo, nuvens e árvores nas laterais da pista.
+2) O circuito deve ser uma pista fechada em loop com linha de largada/chegada visível.
+3) As teclas de seta e WASD devem controlar o kart do jogador (acelerar, frear, virar esquerda/direita).
+4) A tecla Espaço deve ser usada para lançar itens coletados.
+5) Faça a câmera acompanhar o kart do jogador em terceira pessoa.
+6) Coloque caixas de item espalhadas pela pista que, ao serem atravessadas, concedem um item aleatório (casco, banana, boost, estrela).
+7) O casco deve ser lançado para frente e atingir quem estiver no caminho, fazendo o kart atingido girar e perder velocidade.
+8) A banana deve ser largada atrás do kart e, ao ser pisada por qualquer kart, faz ele derrapar e perder velocidade.
+9) O boost deve dar um impulso temporário de velocidade ao jogador.
+10) A estrela deve dar invencibilidade temporária, aumentando a velocidade e derrubando quem encostar.
+11) Coloque pelo menos 3 karts controlados por IA para competir contra o jogador.
+12) A IA deve seguir o trajeto da pista, desviar de obstáculos e usar itens coletados.
+13) A corrida deve ter 3 voltas; ao completar, exibir a classificação final no centro da tela.
+14) Um contador de voltas deve ser exibido na tela (ex: Volta 1/3).
+15) Coloque um velocímetro usando Gauge indicando a velocidade do kart.
+16) Exiba a posição atual do jogador na corrida (1º, 2º, 3º, 4º).
+17) Uma contagem regressiva (3, 2, 1, GO!) deve iniciar a corrida.
+18) A tecla Enter deve iniciar e reiniciar o jogo.
+19) Quando houver colisão com a borda da pista ou obstáculos, o kart deve desacelerar e quicar.
+20) Quando um kart for atingido por um item, deve haver uma animação de giro/explosão e perda de velocidade temporária.
+21) Coloque rampas na pista que fazem o kart saltar no ar.
+22) Informe no centro da tela eventos importantes (ex: "Você foi atingido!", "Volta Final!").
+23) Barras de progresso devem mostrar a posição de cada kart no percurso da corrida.
+24) Um minimap no canto da tela deve mostrar a posição de todos os karts no circuito.
+25) Coloque uma trilha sonora de fundo e efeitos sonoros (motor, coleta de item, colisão, boost) podendo mutar o som.
+26) Coloque ajuste de volume com slider e botões de + e -, com a trilha sonora e os efeitos especiais separados.
+27) Uma tela inicial com título do jogo e botão "Iniciar Corrida" antes de começar.
+28) Uma tela de resultado final mostrando o pódio com as posições de todos os competidores.
+29) Evite colocar montanhas na pista.
+30) Faça o melhor gráfico possível, moderno, bonito e acima do padrão dos jogos em html Coloque texturas, sombras, reflexos e efeitos gráficos.
+31) Crie 3 configs de otimização, baixa, média e alta que apertando G muda de uma para outra. Informa na tela o FPS e quando mudar, mostra para qual foi
+
+tem blender, godot e ffmpeg aqui se precisar C:\Sua\Pasta\Com\Ferramentas
